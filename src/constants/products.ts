@@ -1,0 +1,86 @@
+import { Product } from '../types';
+
+export const SAMPLE_PRODUCTS: Product[] = [
+  {
+    id: 'prod-001',
+    name: 'Vanilla Latte',
+    sku: 'CAF-LAT-001',
+    price: 80.75,
+    category: 'Coffee',
+    stock: 50,
+  },
+  {
+    id: 'prod-002',
+    name: 'Espresso Double',
+    sku: 'CAF-ESP-002',
+    price: 150.25,
+    category: 'Coffee',
+    stock: 99,
+  },
+  {
+    id: 'prod-003',
+    name: 'Dark Mocha Café',
+    sku: 'CAF-MOC-003',
+    price: 125.25,
+    category: 'Coffee',
+    stock: 35,
+  },
+  {
+    id: 'prod-004',
+    name: 'Nitro Cold Brew',
+    sku: 'CAF-COL-004',
+    price: 180.95,
+    category: 'Coffee',
+    stock: 25,
+  },
+  {
+    id: 'prod-005',
+    name: 'Butter Croissant',
+    sku: 'CAF-CRO-005',
+    price: 60.50,
+    category: 'Bakery',
+    stock: 12,
+  },
+  {
+    id: 'prod-006',
+    name: 'Blueberry Muffin',
+    sku: 'CAF-MUF-006',
+    price: 80.75,
+    category: 'Bakery',
+    stock: 18,
+  },
+  {
+    id: 'prod-007',
+    name: 'Fudge Brownie',
+    sku: 'CAF-BRO-007',
+    price: 50.00,
+    category: 'Bakery',
+    stock: 15,
+  },
+  {
+    id: 'prod-008',
+    name: 'Fresh Orange Juice',
+    sku: 'CAF-JUI-008',
+    price: 75.50,
+    category: 'Beverages',
+    stock: 20,
+  },
+  {
+    id: 'prod-009',
+    name: 'Grilled Cheese Sandwich',
+    sku: 'CAF-SAN-009',
+    price: 80.50,
+    category: 'Sandwiches',
+    stock: 8,
+  },
+  {
+    id: 'prod-010',
+    name: 'Chocolate Chip Cookie',
+    sku: 'CAF-COO-010',
+    price: 30.25,
+    category: 'Bakery',
+    stock: 30,
+  },
+];
+
+export const CATEGORIES = ['All', 'Coffee', 'Bakery', 'Beverages', 'Sandwiches'];
